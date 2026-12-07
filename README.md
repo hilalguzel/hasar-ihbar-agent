@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hasar ihbar agent'ı (küçük prototip)
 
 Bir hasar ihbarı e-postasını ve ekindeki kaza tutanağını okuyup çalışanın onaylayacağı bir taslak kayıt hazırlar.
@@ -33,3 +34,6 @@ Gerçek LLM ile: `.env.example` dosyasını `.env` olarak kopyala, `ANTHROPIC_AP
 - Poliçe listesi ve belge kuralları örnek. Kişiler, plakalar ve tutanak uydurma.
 
 Kod Claude ile birlikte yazıldı.
+=======
+# hasar-ihbar-agent
+>>>>>>> dfcfccffc729aa4f62c6ebf383b22096989a9568
