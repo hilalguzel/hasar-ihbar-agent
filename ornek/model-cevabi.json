@@ -1,0 +1,18 @@
+{
+  "acil": false,
+  "ihbar_turu": "kaza",
+  "belgeler": [{ "dosya": "tutanak.pdf", "tur": "kaza_tutanagi" }],
+  "police_no": [],
+  "plaka": [
+    { "deger": "34 ABC 123", "nerede": "e-posta", "alinti": "34 ABC 123 plakalı aracımla" },
+    { "deger": "34ABC123", "nerede": "tutanak.pdf", "alinti": "A aracı plaka: 34 ABC 123" }
+  ],
+  "olay_tarihi": [
+    { "deger": "2026-03-13", "nerede": "e-posta", "alinti": "dün akşam" },
+    { "deger": "2026-03-12", "nerede": "tutanak.pdf", "alinti": "Kaza tarihi: 12.03.2026" }
+  ],
+  "olay_yeri": [
+    { "deger": "Kadıköy", "nerede": "e-posta", "alinti": "Kadıköy'de" },
+    { "deger": "Kadıköy, İstanbul", "nerede": "tutanak.pdf", "alinti": "Kaza yeri: Kadıköy, İstanbul" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HasarIhbari",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["acil", "ek_var", "ihbar_turu", "police_no", "plaka", "olay_tarihi", "olay_yeri", "gelen_belgeler", "eksik_belgeler", "calisana_sor"],
+  "properties": {
+    "acil": { "type": "boolean" },
+    "ek_var": { "type": "boolean" },
+    "ihbar_turu": { "enum": ["kaza", "yol_yardim", "cam", "hirsizlik", "dogal_afet", "diger", "belirsiz"] },
+    "police_no": { "$ref": "#/$defs/bilgi" },
+    "plaka": { "$ref": "#/$defs/bilgi", "description": "Sigortalı araç, karşı taraf değil" },
+    "olay_tarihi": { "$ref": "#/$defs/bilgi", "description": "YYYY-AA-GG" },
+    "olay_yeri": { "$ref": "#/$defs/bilgi" },
+    "gelen_belgeler": { "type": "array", "items": { "$ref": "#/$defs/belge" } },
+    "eksik_belgeler": { "type": "array", "items": { "$ref": "#/$defs/belge" }, "description": "LLM değil, kod doldurur" },
+    "calisana_sor": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "belge": { "enum": ["police", "fatura", "kaza_tutanagi", "ruhsat", "ehliyet", "alkol_raporu", "surucu_beyani", "fotograf", "diger"] },
+    "bilgi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["deger", "durum", "kaynaklar"],
+      "properties": {
+        "deger": { "type": ["string", "null"] },
+        "durum": { "enum": ["bulundu", "yok", "celiskili"] },
+        "kaynaklar": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["nerede", "alinti"],
+            "properties": {
+              "nerede": { "type": "string" },
+              "alinti": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
